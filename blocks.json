@@ -272,10 +272,10 @@
       "url": "https://github.com/edgeimpulse/synthetic-data-block-mix-audio-noise-snr"
     },
     {
-      "id": "synthetic-data-block-whisper-keywords",
+      "id": "synthetic-data-block-tts-keywords",
       "category": "synthetic-data",
       "description": "Custom synthetic data block that generates keyword voice samples with OpenAI text-to-speech",
-      "url": "https://github.com/edgeimpulse/synthetic-data-block-whisper-keywords"
+      "url": "https://github.com/edgeimpulse/synthetic-data-block-tts-keywords"
     },
     {
       "id": "transformation-block-image-resize",

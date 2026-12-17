@@ -83,7 +83,7 @@ This page lists the public custom block example repositories in this GitHub orga
 | [synthetic-data-block-dall-e](https://github.com/edgeimpulse/synthetic-data-block-dall-e) | Custom synthetic data block that generates images with DALL-E 3 |
 | [synthetic-data-block-flux-pro](https://github.com/edgeimpulse/synthetic-data-block-flux-pro) | Custom synthetic data block that generates images with Flux-pro through Replicate |
 | [synthetic-data-block-mix-audio-noise-snr](https://github.com/edgeimpulse/synthetic-data-block-mix-audio-noise-snr) | Custom synthetic data block that mixes noise into audio files at target signal-to-noise ratios |
-| [synthetic-data-block-whisper-keywords](https://github.com/edgeimpulse/synthetic-data-block-whisper-keywords) | Custom synthetic data block that generates keyword voice samples with OpenAI text-to-speech |
+| [synthetic-data-block-tts-keywords](https://github.com/edgeimpulse/synthetic-data-block-tts-keywords) | Custom synthetic data block that generates keyword voice samples with OpenAI text-to-speech |
 
 ### Transformation blocks
 
