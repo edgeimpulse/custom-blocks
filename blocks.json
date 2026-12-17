@@ -134,12 +134,6 @@
       "url": "https://github.com/edgeimpulse/learning-block-scikit"
     },
     {
-      "id": "learning-block-sklearn-linear-models",
-      "category": "learning",
-      "description": "Collection of custom learning blocks that train scikit-learn linear, logistic, and ridge regression and classification models",
-      "url": "https://github.com/edgeimpulse/learning-block-sklearn-linear-models"
-    },
-    {
       "id": "learning-block-sklearn-random-forest",
       "category": "learning",
       "description": "Custom learning block that trains scikit-learn random forest classification and regression models",
