@@ -52,7 +52,6 @@ This page lists the public custom block example repositories in this GitHub orga
 | [learning-block-pytorch](https://github.com/edgeimpulse/learning-block-pytorch) | Custom learning block that trains a small fully connected neural network in PyTorch |
 | [learning-block-rl-core](https://github.com/edgeimpulse/learning-block-rl-core) | Shared Python package that custom reinforcement learning blocks use to train robot policies in simulation |
 | [learning-block-scikit](https://github.com/edgeimpulse/learning-block-scikit) | Custom learning block that trains a scikit-learn logistic regression model |
-| [learning-block-sklearn-linear-models](https://github.com/edgeimpulse/learning-block-sklearn-linear-models) | Collection of custom learning blocks that train scikit-learn linear, logistic, and ridge regression and classification models |
 | [learning-block-sklearn-random-forest](https://github.com/edgeimpulse/learning-block-sklearn-random-forest) | Custom learning block that trains scikit-learn random forest classification and regression models |
 | [learning-block-svm](https://github.com/edgeimpulse/learning-block-svm) | Custom learning block that trains a scikit-learn support vector machine (SVM) classifier |
 | [learning-block-tao-pyt](https://github.com/edgeimpulse/learning-block-tao-pyt) | Deprecated: Custom learning block for NVIDIA TAO PyTorch models |
